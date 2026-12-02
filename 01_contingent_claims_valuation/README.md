@@ -19,3 +19,5 @@ This module unifies four complementary numerical and symbolic engines under a si
 Run the cross-paradigm benchmark suite via:
 ```bash
 pytest test_contingent_claims.py
+```
+The test suite confirms numerical agreement across Crank-Nicolson PDE, arbitrary-precision binomial expansion, and variance-reduced Monte Carlo against closed-form Black-Scholes benchmarks, while verifying the early-exercise premium of American puts.
